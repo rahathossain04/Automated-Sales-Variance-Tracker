@@ -14,5 +14,4 @@ Regional branch managers struggled with messy, duplicate-filled spreadsheets whe
 - **Top Performing Branch:** Chattogram led overall revenue (36.9% of net sales) and exceeded its March target by **+6.36%**.
 - **Growth Opportunity:** Dhaka experienced a **-35%** variance against target in March, signaling a need for promotional intervention.
 
-### 📸 Dashboard Preview
-![Dashboard Preview](dashboard_preview.png)
+
