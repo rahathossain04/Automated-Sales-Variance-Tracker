@@ -1,0 +1,8 @@
+Order_ID,Order_Date,Branch,Category,Product_Name,Units_Sold,Unit_Price,Discount
+ORD-3001,2026-01-09,Sylhet,Clothing,Winter Jacket,3,3200,0.10
+ORD-3002,2026-01-20,sylhet ,Electronics,Wireless Earbuds,6,2100,0.05
+ORD-3003,2026-02-08,SYLHET,Home & Kitchen,Coffee Maker,2,4200,0.00
+ORD-3004,2026-02-14,Sylhet,Accessories,Sunglasses,7,1100,0.05
+ORD-3005,2026-03-03,Sylhet,Electronics,Portable SSD,2,6000,0.00
+ORD-3005,2026-03-03,Sylhet,Electronics,Portable SSD,2,6000,0.00
+ORD-3006,2026-03-21,Sylhet  ,Clothing,Casual Sneakers,4,2400,0.10

@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Branch,Category,Product_Name,Units_Sold,Unit_Price,Discount
+ORD-1001,2026-01-05,Dhaka,Electronics,Wireless Mouse,5,1200,0.05
+ORD-1002,2026-01-08,  dhaka ,Clothing,Cotton T-Shirt,10,650,0.00
+ORD-1002,2026-01-08,  dhaka ,Clothing,Cotton T-Shirt,10,650,0.00
+ORD-1003,2026-01-12,DHAKA,Home & Kitchen,Electric Kettle,3,2200,0.10
+ORD-1004,2026-01-18,Dhaka,Electronics,Mechanical Keyboard,2,4500,0.05
+ORD-1005,2026-02-02,Dhaka,Accessories,Laptop Backpack,4,1800,0.00
+ORD-1006,2026-02-10,dhaka,Clothing,Denim Jeans,6,1500,0.15
+ORD-1007,2026-02-15,Dhaka  ,Electronics,USB-C Hub,8,1600,0.05
+ORD-1008,2026-03-04,Dhaka,Home & Kitchen,Blender,2,3500,0.00
+ORD-1009,2026-03-14,Dhaka,Accessories,Smart Watch Strap,12,500,0.00
